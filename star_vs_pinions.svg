@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="880" viewBox="0 0 1220 880">
+<rect width="1220" height="880" fill="#f7f4ef"/>
+<text x="610.0" y="46" font-family="Helvetica,Arial,sans-serif" font-size="30" font-weight="600" fill="#222" text-anchor="middle">Pin-disc → ribbed &#8220;star&#8221; carrier</text>
+<text x="610.0" y="74" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#555" text-anchor="middle">web / rib material added at peg roots — cylindrical contact faces unchanged</text>
+<text x="320" y="150" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#555" text-anchor="middle">BEFORE</text>
+<text x="320" y="174" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#555" text-anchor="middle">bare pins on disc</text>
+<circle cx="320" cy="360" r="190" fill="#d98a5b" stroke="#8a4a28" stroke-width="3"/>
+<circle cx="320.0" cy="222.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<circle cx="439.5" cy="291.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<circle cx="439.5" cy="429.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<circle cx="320.0" cy="498.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<circle cx="200.5" cy="429.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<circle cx="200.5" cy="291.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<rect x="270" y="310" width="100" height="100" rx="6" fill="#b9683f" stroke="#5e3019" stroke-width="3"/>
+<text x="900" y="150" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#2f6f66" text-anchor="middle">AFTER</text>
+<text x="900" y="174" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#555" text-anchor="middle">ribs tie each peg root to the hub</text>
+<circle cx="900" cy="360" r="190" fill="#d98a5b" stroke="#8a4a28" stroke-width="3"/>
+<polygon points="922.0,314.0 916.0,246.0 884.0,246.0 878.0,314.0" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<polygon points="950.8,356.1 1006.7,316.9 990.7,289.1 928.8,317.9" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<polygon points="928.8,402.1 990.7,430.9 1006.7,403.1 950.8,363.9" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<polygon points="878.0,406.0 884.0,474.0 916.0,474.0 922.0,406.0" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<polygon points="849.2,363.9 793.3,403.1 809.3,430.9 871.2,402.1" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<polygon points="871.2,317.9 809.3,289.1 793.3,316.9 849.2,356.1" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<circle cx="900.0" cy="222.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<path d="M 868.1 233.6 A 34 34 0 1 1 931.9 233.6" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1019.5" cy="291.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<path d="M 993.5 269.1 A 34 34 0 1 1 1025.4 324.5" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1019.5" cy="429.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<path d="M 1025.4 395.5 A 34 34 0 1 1 993.5 450.9" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="900.0" cy="498.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<path d="M 931.9 486.4 A 34 34 0 1 1 868.1 486.4" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="780.5" cy="429.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<path d="M 806.5 450.9 A 34 34 0 1 1 774.6 395.5" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<circle cx="780.5" cy="291.0" r="34" fill="#c8784d" stroke="#6f3a1f" stroke-width="3"/>
+<path d="M 774.6 324.5 A 34 34 0 1 1 806.5 269.1" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<rect x="850" y="310" width="100" height="100" rx="6" fill="#b9683f" stroke="#5e3019" stroke-width="3"/>
+<line x1="1150" y1="250" x2="1043.3115057222526" y2="270.6" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="1043.3115057222526" cy="270.6" r="3.5" fill="#1f6feb"/>
+<text x="1158" y="246" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#1f6feb" text-anchor="start">contact face</text>
+<text x="1158" y="266" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#1f6feb" text-anchor="start">UNCHANGED</text>
+<line x1="650" y1="250" x2="966.6839560914018" y2="398.5" stroke="#2f6f66" stroke-width="2"/>
+<circle cx="966.6839560914018" cy="398.5" r="3.5" fill="#2f6f66"/>
+<text x="642" y="246" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#2f6f66" text-anchor="end">added web /</text>
+<text x="642" y="266" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#2f6f66" text-anchor="end">rib material</text>
+<line x1="665" y1="470" x2="880.0" y2="370.0" stroke="#5e3019" stroke-width="2"/>
+<circle cx="880.0" cy="370.0" r="3.5" fill="#5e3019"/>
+<text x="657" y="474" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#5e3019" text-anchor="end">hub</text>
+<text x="610.0" y="600" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#222" text-anchor="middle">Section A–A  (root detail)</text>
+<rect x="250" y="800" width="720" height="34" fill="#d98a5b" stroke="#8a4a28" stroke-width="2.5"/>
+<rect x="300" y="670" width="60" height="130" fill="#b9683f" stroke="#5e3019" stroke-width="2.5"/>
+<path d="M 760 800 L 760 672.0 A 32.0 32.0 0 0 1 824 672.0 L 824 800 Z" fill="#c8784d" stroke="#6f3a1f" stroke-width="2.5"/>
+<path d="M 360 794 L 760 794 L 760 730 Q 390 770 360 730 Z" fill="#5bb3a6" stroke="#2f6f66" stroke-width="2.5"/>
+<line x1="824" y1="672.0" x2="824" y2="722" stroke="#1f6feb" stroke-width="5" stroke-linecap="round"/>
+<text x="838" y="710" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f6feb" text-anchor="start">contact face (cylindrical) — untouched</text>
+<line x1="620" y1="670" x2="560.0" y2="760" stroke="#2f6f66" stroke-width="2"/>
+<circle cx="560.0" cy="760" r="3.5" fill="#2f6f66"/>
+<text x="612" y="666" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#2f6f66" text-anchor="end">rib stays low at the root</text>
+<text x="330" y="858" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#5e3019" text-anchor="middle">hub</text>
+<text x="792.0" y="858" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#6f3a1f" text-anchor="middle">peg / pinion</text>
+</svg>
